@@ -75,4 +75,4 @@ The Shiny app expects a CSV with columns such as:
 Add a license of your choice (e.g., MIT) here.
 
 ## 🙋 Author
-Jenica — B.Tech AI & Data Science, Mepco Schlenk Engineering College
+Jenicadeva Christa S — B.Tech AI & Data Science, Mepco Schlenk Engineering College
